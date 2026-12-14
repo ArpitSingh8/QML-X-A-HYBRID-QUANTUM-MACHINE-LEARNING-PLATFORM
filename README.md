@@ -36,7 +36,5 @@ Upload a CSV with numeric feature columns and one target column. Select the targ
 pytest -q
 ```
 
-## Suggested AKTU title
+## Suggested title
 **QML-X: A Hybrid Quantum Machine Learning Platform for Comparative Classification**
-
-Record your own experimental results and screenshots. Do not invent accuracy figures. Cite Qiskit, Scikit-learn, and the datasets in your report.
